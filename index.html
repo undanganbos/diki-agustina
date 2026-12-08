@@ -204,6 +204,62 @@
       .person .nick { font-family: var(--script); font-size: 1.9rem; color: var(--gold); line-height: 1.2; }
       .ampersand { font-family: var(--script); font-size: 3rem; color: var(--gold-soft); line-height: 1; margin: .6rem 0 0; }
 
+      /* ---------- Story / Timeline ---------- */
+      .story-timeline {
+        position: relative;
+        max-width: 540px;
+        margin: 1.2rem auto 0;
+        padding: .4rem 0 .2rem;
+      }
+      .story-timeline::before {
+        content: "";
+        position: absolute;
+        top: 18px; bottom: 18px; left: 50%;
+        width: 1px;
+        transform: translateX(-50%);
+        background: linear-gradient(to bottom, transparent, var(--gold-pale) 10%, var(--gold-pale) 90%, transparent);
+      }
+      .story-moment {
+        position: relative;
+        text-align: center;
+        padding: 1.9rem .4rem 2.1rem;
+      }
+      .story-moment:first-child { padding-top: .6rem; }
+      .story-moment:last-child { padding-bottom: .4rem; }
+      .story-dot {
+        width: 11px; height: 11px;
+        margin: 0 auto 1rem;
+        background: var(--gold-soft);
+        border: 2px solid var(--ivory);
+        box-shadow: 0 0 0 1px var(--gold-pale);
+        transform: rotate(45deg);
+        position: relative; z-index: 1;
+      }
+      .story-date {
+        display: inline-block;
+        font-family: var(--sans);
+        font-size: .72rem; font-weight: 500;
+        letter-spacing: .28em; text-transform: uppercase;
+        color: var(--gold-deep);
+        background: var(--paper);
+        border: 1px solid var(--gold-pale);
+        border-radius: 999px;
+        padding: .38rem .95rem .34rem 1.2rem;
+        margin-bottom: .85rem;
+      }
+      .story-moment h3 {
+        font-family: var(--serif);
+        font-weight: 600;
+        font-size: 1.55rem;
+        line-height: 1.25;
+        color: var(--ink);
+        margin: 0 0 .65rem;
+      }
+      .story-moment p {
+        font-size: 1.22rem; font-style: italic; color: var(--ink-soft);
+        line-height: 1.8; margin: 0 auto; max-width: 480px;
+      }
+
       /* ---------- Gallery ---------- */
       .gallery { background: var(--paper); border-top: 1px solid var(--gold-pale); border-bottom: 1px solid var(--gold-pale); }
       .gallery-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; max-width: 560px; margin: 0 auto; }
@@ -393,6 +449,36 @@
           <p class="nick">Atin</p>
           <h3>Agustina Supriyatin</h3>
           <p class="soft">Putri dari Bapak Sarno &amp; Ibu Sumiarti</p>
+        </div>
+      </section>
+
+      <!-- ================= STORY ================= -->
+      <section id="kisah">
+        <p class="eyebrow reveal">Cerita Cinta</p>
+        <h2 class="title reveal">Kisah Kami</h2>
+        <div class="divider reveal" aria-hidden="true">
+          <svg viewBox="0 0 190 20" fill="none" stroke="currentColor" stroke-width="1"><path d="M0 10 H74"/><path d="M116 10 H190"/><path d="M95 3 L102 10 L95 17 L88 10 Z" fill="currentColor" stroke="none"/><circle cx="80" cy="10" r="1.6" fill="currentColor" stroke="none"/><circle cx="110" cy="10" r="1.6" fill="currentColor" stroke="none"/></svg>
+        </div>
+        <div class="story-timeline">
+          <article class="story-moment reveal">
+            <div class="story-dot" aria-hidden="true"></div>
+            <span class="story-date">2017</span>
+            <h3>Awal Bertemu</h3>
+            <p>Berawal dari angkot sepulang sekolah pada tahun 2017 — kendaraan sederhana yang menjadi saksi bisu tumbuhnya benih rasa di antara kami — perjalanan cinta kami sempat tersesat dan terhenti di tengah jalan, hingga akhirnya takdir mempertemukan kami kembali pada tahun 2024 untuk melanjutkan perjalanan menuju pernikahan.</p>
+          </article>
+
+          <article class="story-moment reveal">
+            <div class="story-dot" aria-hidden="true"></div>
+            <span class="story-date">30 Januari 2026</span>
+            <h3>Lamaran</h3>
+            <p>Setelah perjalanan panjang yang berliku, pada 30 Januari 2026 kami memutuskan untuk mengikat janji dalam lamaran — sebuah langkah pasti untuk mengakhiri penantian dan memulai babak baru menuju pernikahan.</p>
+          </article>
+
+          <article class="story-moment reveal">
+            <div class="story-dot" aria-hidden="true"></div>
+            <h3>Momen Pernikahan</h3>
+            <p>Hampir satu dekade kami saling mengenal — melewati pertemuan, perpisahan, dan pertemuan kembali — hingga akhirnya kami memutuskan untuk mengarungi sisa perjalanan hidup ini bersama-sama, berjuang dalam satu ikatan suci: pernikahan.</p>
+          </article>
         </div>
       </section>
 
